@@ -1,77 +1,96 @@
 <!DOCTYPE html>
 <html lang="en">
-
-<head>
+  <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width,initial-scale=1" />
     <title>Citation Manager</title>
     <script src="https://cdn.tailwindcss.com"></script>
-</head>
+  </head>
 
-<body class="bg-gray-50 text-gray-800 antialiased">
-
-    <!-- NAV -->
+  <body class="bg-gray-50 text-gray-800 antialiased">
     <header class="bg-white border-b">
-        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="flex items-center justify-between h-16">
-                <a href="/" class="flex items-center gap-3">
-                    <svg class="w-8 h-8 text-orange-600" viewBox="0 0 24 24" fill="none">
-                        <path d="M4 6h16v12H4z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
-                            stroke-linejoin="round"></path>
-                        <path d="M8 10h8M8 14h8" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
-                            stroke-linejoin="round"></path>
-                    </svg>
-                    <span class="text-xl font-semibold text-gray-900">Citation Manager</span>
-                </a>
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex items-center justify-between h-16">
+          <a href="/" class="flex items-center gap-3">
+            <svg
+              class="w-8 h-8 text-orange-600"
+              viewBox="0 0 24 24"
+              fill="none"
+            >
+              <path
+                d="M4 6h16v12H4z"
+                stroke="currentColor"
+                stroke-width="1.5"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              ></path>
+              <path
+                d="M8 10h8M8 14h8"
+                stroke="currentColor"
+                stroke-width="1.5"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              ></path>
+            </svg>
+            <span class="text-xl font-semibold text-gray-900"
+              >Citation Manager</span
+            >
+          </a>
 
-                <nav class="hidden sm:flex items-center gap-4">
-                    <a href="/add/" class="px-3 py-2 rounded-md text-sm text-gray-700 hover:bg-gray-100">Add
-                        Reference</a>
-                    <a href="/references/"
-                        class="px-3 py-2 rounded-md text-sm text-orange-600 bg-orange-50 hover:bg-orange-100">
-                        Saved Papers
-                    </a>
-                </nav>
-            </div>
+          <nav class="hidden sm:flex items-center gap-4">
+            <a
+              href="/add/"
+              class="px-3 py-2 rounded-md text-sm text-gray-700 hover:bg-gray-100"
+              >Add Reference</a
+            >
+            <a
+              href="/references/"
+              class="px-3 py-2 rounded-md text-sm text-orange-600 bg-orange-50 hover:bg-orange-100"
+            >
+              Saved Papers
+            </a>
+          </nav>
         </div>
+      </div>
     </header>
 
-    <!-- HERO (Centered Layout) -->
     <main class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 mt-16">
-        <div class="bg-white p-10 rounded-2xl shadow-sm">
-            <h1 class="text-4xl font-extrabold text-gray-900 text-center">
-                Manage Your References Easily
-            </h1>
+      <div class="bg-white p-10 rounded-2xl shadow-sm">
+        <h1 class="text-4xl font-extrabold text-gray-900 text-center">
+          Manage Your References Easily
+        </h1>
 
-            <p class="mt-4 text-gray-600 text-center max-w-2xl mx-auto">
-                Add references, attach PDFs, and export in BibTeX, MLA, or IEEE instantly.
-                Clean, simple, and fast — made to keep your bibliography organized.
-            </p>
+        <p class="mt-4 text-gray-600 text-center max-w-2xl mx-auto">
+          Add references, attach PDFs, and export in BibTeX, MLA, or IEEE
+          instantly. Clean, simple, and fast — made to keep your bibliography
+          organized.
+        </p>
 
-            <div class="mt-8 flex justify-center gap-4">
-                <a href="/add/" class="px-6 py-3 bg-orange-600 text-white rounded-lg shadow hover:bg-orange-700">
-                    + Add Reference
-                </a>
-                <a href="/references/" class="px-6 py-3 border rounded-lg hover:bg-gray-50">
-                    View References
-                </a>
-            </div>
-
-
-
+        <div class="mt-8 flex justify-center gap-4">
+          <a
+            href="/add/"
+            class="px-6 py-3 bg-orange-600 text-white rounded-lg shadow hover:bg-orange-700"
+          >
+            + Add Reference
+          </a>
+          <a
+            href="/references/"
+            class="px-6 py-3 border rounded-lg hover:bg-gray-50"
+          >
+            View References
+          </a>
         </div>
+      </div>
     </main>
 
     <footer class="mt-12 py-8">
-        <div class="text-center text-sm text-gray-500">
-            © <span id="year"></span> Citation Manager
-        </div>
+      <div class="text-center text-sm text-gray-500">
+        © <span id="year"></span> Citation Manager
+      </div>
     </footer>
 
     <script>
-        document.getElementById('year').innerText = new Date().getFullYear();
+      document.getElementById("year").innerText = new Date().getFullYear();
     </script>
-
-</body>
-
+  </body>
 </html>

@@ -6,8 +6,6 @@ register = template.Library()
 def format_reference(reference, style="ieee"):
     if not reference:
         return ""
-
-    # BibTeX type matches ref_type literally
     bibtex_type = {
         "book": "book",
         "research paper": "researchpaper",

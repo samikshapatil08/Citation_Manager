@@ -20,6 +20,8 @@ def add_reference(request):
     return render(request, 'references/add_reference.html', {'form': form})
 
 def update_reference(request, pk):
+
+    
     reference = get_object_or_404(Reference, pk=pk)
     if request.method == 'POST':
         form = ReferenceForm(request.POST, request.FILES, instance=reference)
